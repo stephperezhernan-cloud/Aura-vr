@@ -12,12 +12,6 @@ Sitio web académico en HTML, CSS y JavaScript. Esta versión conserva el diseñ
 - Recorrido virtual: https://youtu.be/Ip4yYRAjp8U
 - Video explicativo: https://youtu.be/591fAViB3us
 
-## Publicar con GitHub Pages
-1. Descomprime el ZIP.
-2. Sube el contenido de la carpeta (incluyendo `assets`) al repositorio.
-3. En GitHub abre Settings → Pages.
-4. Selecciona Deploy from a branch, rama `main` y carpeta `/ (root)`.
-5. Guarda y espera a que se publique.
 
 Los videos se reproducen desde YouTube, por lo que se necesita conexión a internet para verlos.
 
